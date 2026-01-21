@@ -1,5 +1,3 @@
-# 🐹 Anotações do Curso "Go: A Linguagem do Google"
-
 ## 📚 **Introdução ao Go**
 
 ### **O que é Go?**
