@@ -1,5 +1,5 @@
-[Curso da Alura
-](https://cursos.alura.com.br/course/golang)
+[Curso da Alura](https://cursos.alura.com.br/course/golang
+)
 
 ## 📚 **Introdução ao Go**
 
