@@ -4,4 +4,4 @@ Welcome to the website-monitoring wiki!
 
 ## 🎓[Certificado](https://cursos.alura.com.br/certificate/8653bba9-bf8e-4115-9fde-2566297f9f5d?lang=pt_BR)
 
-## [Próximos Passos Frontend Web](https://github.com/luacarol/website-monitoring/wiki/Pr%C3%B3ximos-Passos-Frontend-Web)
+## 🚀[Próximos Passos Frontend Web](https://github.com/luacarol/website-monitoring/wiki/Pr%C3%B3ximos-Passos-Frontend-Web)
